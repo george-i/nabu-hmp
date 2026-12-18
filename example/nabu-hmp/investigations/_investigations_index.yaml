@@ -1,0 +1,7 @@
+schema_version: investigations_index_2026_12_09_14_10
+investigations:
+ export_last_page_missing:
+  file: nabu-hmp/investigations/export-last-page-missing-2026-12-09.md
+  title: Export omits the last partial page
+  status: open
+  affected_workflows: [report_export_flow]

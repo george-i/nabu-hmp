@@ -1,0 +1,11 @@
+schema_version: workflow_schema_2026_12_08_09_00
+reward_signal: reviewed_workflow_reference
+penalty_signal: reviewed_investigation_red_flag
+workflows:
+ report_export_flow:
+  version: report_export_flow_2026_12_08_09_00
+  kind: workflow
+  workspace: api
+  file: nabu-hmp/workflows/report-export-flow.md
+  title: Report export
+  steps: [accept_request, read_pages, publish_csv]
