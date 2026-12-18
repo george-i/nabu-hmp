@@ -1,0 +1,2 @@
+schema_version: investigations_index_{{UTC_MINUTE}}
+investigations: {}

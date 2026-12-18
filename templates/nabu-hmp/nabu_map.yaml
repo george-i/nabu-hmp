@@ -1,0 +1,28 @@
+map_version: 1
+manual: nabu-hmp/nabu_manual.md
+product_rules: nabu-hmp/product_rules.md
+knowledge:
+ workflows:
+  when: nontrivial_task
+  signal: reward
+  index: nabu-hmp/workflows/workflow_schema.yaml
+  select: workflows.<workflow_name>.file
+ investigations:
+  when: after_workflow_lookup
+  signal: penalty
+  rules: nabu-hmp/investigations/_investigation_rules.md
+  index: nabu-hmp/investigations/_investigations_index.yaml
+  match: affected_workflows
+  fallback: title_or_identifier
+  select: investigations.<investigation_id>.file
+ research:
+  when: research_requested_or_study_named
+  rules: nabu-hmp/research/_research_rules.md
+  directory: nabu-hmp/research/
+  select: requested_topic_or_named_study
+ uncertainties:
+  when: material_implementation_or_behavior_change
+  rules: nabu-hmp/unknowns/_unknowns_matrix_rules.md
+  register: nabu-hmp/unknowns/unknowns_matrix_list.md
+  match: [affected_workflows, endpoints, providers, source_paths]
+  statuses: [open, blocked, under_review]

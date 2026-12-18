@@ -1,0 +1,19 @@
+{
+  "name": "nabu-hmp",
+  "version": "0.5.0",
+  "description": "Repository-based operating manual, knowledge files and consistency checks for human-AI software development.",
+  "type": "module",
+  "bin": {
+    "nabu": "bin/nabu-hmp.js",
+    "nabu-hmp": "bin/nabu-hmp.js"
+  },
+  "files": ["bin", "lib", "templates", "example", "hmp-nabu.md"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "prepack": "npm test"
+  },
+  "dependencies": {
+    "yaml": "^2.8.2"
+  }
+}

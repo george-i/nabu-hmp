@@ -1,0 +1,4 @@
+schema_version: workflow_schema_{{UTC_MINUTE}}
+reward_signal: reviewed_workflow_reference
+penalty_signal: reviewed_investigation_red_flag
+workflows: {}
